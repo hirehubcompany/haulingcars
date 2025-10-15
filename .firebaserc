@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "pastifystores": "pastify-stores",
+    "default": "pastify-stores"
+  },
+  "targets": {},
+  "etags": {}
+}

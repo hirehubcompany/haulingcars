@@ -1,0 +1,38 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "pastify-stores",
+          "appId": "1:998660727269:android:07fb80e7b8867c81610f0c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "pastify-stores",
+          "configurations": {
+            "android": "1:998660727269:android:07fb80e7b8867c81610f0c",
+            "ios": "1:998660727269:ios:4a46a25883cf49a5610f0c",
+            "macos": "1:998660727269:ios:4a46a25883cf49a5610f0c",
+            "web": "1:998660727269:web:d4ac650b6df61989610f0c",
+            "windows": "1:998660727269:web:18f0eb77ef1db1a1610f0c"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ]
+    }
+  ]
+}
